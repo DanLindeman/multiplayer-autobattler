@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://23nriuheic6e"]
+
+[ext_resource type="Script" path="res://card.gd" id="1_5ygyu"]
+[ext_resource type="Texture2D" uid="uid://dkbafxdjuqbqa" path="res://rps.png" id="1_ysx78"]
+
+[node name="card" type="ColorRect"]
+custom_minimum_size = Vector2(50, 60)
+offset_right = 50.0
+offset_bottom = 60.0
+color = Color(0, 0.491453, 0.570858, 1)
+script = ExtResource("1_5ygyu")
+type = "scissors"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_ysx78")
+centered = false
+hframes = 3

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bm68n2okyhel5"]
+
+[ext_resource type="Script" path="res://lobby.gd" id="1_2d1v2"]
+
+[node name="Lobby" type="Node"]
+script = ExtResource("1_2d1v2")
